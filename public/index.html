@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sign in · Vault</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="layout">
+    <section class="brand-panel">
+      <div class="brand-mark"><span class="dot"></span> vault / auth</div>
+      <div class="scan-frame">
+        <b></b>
+        <h1 class="brand-headline">A small, honest auth system.</h1>
+        <p class="brand-sub">Node.js and Express on the backend, SQLite for storage, and a JWT held in an httpOnly cookie — nothing more than a login system needs.</p>
+      </div>
+      <div class="brand-foot">status: session encrypted &amp; scoped</div>
+    </section>
+
+    <section class="form-panel">
+      <div class="card">
+        <h1>Welcome back</h1>
+        <p class="lead">Sign in to your account to continue.</p>
+
+        <div id="message" class="message"></div>
+
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" required />
+          </div>
+          <button type="submit" class="btn" id="submit-btn">Sign in</button>
+        </form>
+
+        <p class="alt-action">Don't have an account? <a href="/register">Create one</a></p>
+      </div>
+    </section>
+  </div>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>

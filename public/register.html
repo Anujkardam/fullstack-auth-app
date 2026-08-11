@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Create account · Vault</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="layout">
+    <section class="brand-panel">
+      <div class="brand-mark"><span class="dot"></span> vault / auth</div>
+      <div class="scan-frame">
+        <b></b>
+        <h1 class="brand-headline">Passwords never leave this server in the clear.</h1>
+        <p class="brand-sub">Every password is hashed with bcrypt before it touches the database. We only ever store the hash.</p>
+      </div>
+      <div class="brand-foot">status: registration open</div>
+    </section>
+
+    <section class="form-panel">
+      <div class="card">
+        <h1>Create your account</h1>
+        <p class="lead">It takes less than a minute.</p>
+
+        <div id="message" class="message"></div>
+
+        <form id="register-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Ada Lovelace" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="At least 8 characters" autocomplete="new-password" required />
+            <div class="field-hint">Use 8 or more characters. Mix it up if you can.</div>
+          </div>
+          <button type="submit" class="btn" id="submit-btn">Create account</button>
+        </form>
+
+        <p class="alt-action">Already have an account? <a href="/">Sign in</a></p>
+      </div>
+    </section>
+  </div>
+
+  <script src="/js/register.js"></script>
+</body>
+</html>
